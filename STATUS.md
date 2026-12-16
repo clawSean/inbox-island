@@ -1,6 +1,6 @@
 # STATUS
 
-Updated: 2026-11-04 by Sean
+Updated: 2026-12-15 by Sean
 
 ## Current decision
 
@@ -119,6 +119,17 @@ Prepared under `webstore/`:
   hashes the exact Store ZIP.
 
 ## Remaining public-launch gates
+
+Gate 1 is **done (2026-12-15)**: the project IAM table shows
+`seancrustacean@gmail.com` as Editor (Legacy) beside the project owner,
+granted through JPop's shared owner tab at his request. The Store publisher account for item `jeemdbgakejlmmmbngpihndfkjiddbhl`
+is still unrecorded. Gates 2-5 remain open.
+
+An independent publish-path review on 2026-12-15 recommends submitting Store
+review and restricted-scope verification in parallel after the live pilot,
+a Private trusted-tester Store release first, and Public only after Google's
+verification. The unused Web OAuth client is confirmed absent from the `0.5.0`
+package but has not been deleted yet; Audience and Branding were not inspected.
 
 1. In one JPop-authenticated owner action, grant
    `seancrustacean@gmail.com` the project-scoped **Editor** role on the

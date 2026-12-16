@@ -1,11 +1,11 @@
 # Chrome Web Store submission kit
 
-Updated 2026-11-03 for canonical item ID
+Updated 2026-12-15 for canonical item ID
 `jeemdbgakejlmmmbngpihndfkjiddbhl`.
 
 This directory contains copy and synthetic-only assets for the existing Web
 Store draft. It is not proof that the extension or Google OAuth app has been
-approved.
+approved. As of 2026-12-15 nothing here has been uploaded or submitted.
 
 The public source/support repository and final privacy endpoints are live:
 
@@ -18,8 +18,11 @@ The public source/support repository and final privacy endpoints are live:
 - `LISTING.md` — Store Listing form copy and URLs.
 - `PRIVACY-PRACTICES.md` — Privacy tab answers and prominent disclosure.
 - `PRIVACY-POLICY.md` — canonical public policy source.
-- `TEST-INSTRUCTIONS.md` — reviewer steps requiring no account or credentials.
-- `SUBMISSION-CHECKLIST.md` — exact gates, human dashboard steps, and deadline.
+- `TEST-INSTRUCTIONS.md` — reviewer steps: a credential-free demo of the UI
+  and classifier, plus a Gmail path whose state-dependent sentences must be
+  confirmed before pasting.
+- `SUBMISSION-CHECKLIST.md` — exact gates, dashboard steps, the Private and
+  Public release gates, and the 30-day staged-approval expiry.
 - `SBOM.spdx.json` — SPDX 2.3 package inventory; the extension has no npm
   dependencies.
 - `assets/` — 128px icon, two 1280×800 screenshots, and SHA-256 receipt.
@@ -47,15 +50,30 @@ byte-compares, revalidates, scans, and hashes the result.
 The published `0.4.9` ZIP is a historical deferred-review artifact and must not
 be made public. `0.5.0` replaces its private Web OAuth flow with the documented
 Chrome Extension client and is the only public-release candidate. Its final
-source, package-tree, and ZIP receipt will replace `PACKAGE-RECEIPT.json` only
-after the complete clean-tree release gate passes.
+source, package-tree, and ZIP receipt are recorded in `PACKAGE-RECEIPT.json`,
+generated after the complete clean-tree release gate passed. Regenerate the
+receipt only if the package bytes change.
 
 Public Gmail authorization remains a separate Google review:
 `gmail.readonly` is restricted. The first release supports Google Chrome only;
 Arc and Dia are excluded from the support claim because their fresh-profile
-OAuth probes reach Google's provider-error page. Live-account Chrome proof,
-Store submission, Google verification, and Google's assessment
-determination remain before manual publication.
+OAuth probes reach Google's provider-error page.
+
+Still open as of 2026-12-15: OAuth promotion to In Production, the
+live-account Chrome proof, the Store upload and submission, Google
+verification, and Google's assessment determination. The plan is to submit
+Store review and Google verification in parallel after the live pilot, release
+Private to trusted testers first, and go Public only after Google's
+verification. See `SUBMISSION-CHECKLIST.md`.
+
+## Primary sources rechecked 2026-12-15
+
+- Publishing and the 30-day staged window: https://developer.chrome.com/docs/webstore/publish
+- Visibility and trusted testers: https://developer.chrome.com/docs/webstore/cws-dashboard-distribution
+- Test instructions: https://developer.chrome.com/docs/webstore/cws-dashboard-test-instructions
+- Listing fields and Official URL: https://developer.chrome.com/docs/webstore/cws-dashboard-listing
+- API publishing, visibility, and rollout limits: https://developer.chrome.com/docs/webstore/using-api
+- Unverified apps and the new-user cap: https://support.google.com/cloud/answer/7454865
 
 ## Primary sources checked 2026-11-03
 

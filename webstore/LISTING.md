@@ -24,9 +24,13 @@
 > • Mail goes directly from Google to your browser.
 > • No Inbox Island server, cloud AI, telemetry, ads, or remote code receives
 >   mailbox content.
-> • OAuth access is short-lived and memory-only.
+> • Inbox Island holds the short-lived OAuth access token only in
+>   extension-page memory and never writes it to extension storage or
+>   refreshes it. Chrome may temporarily cache that token as part of browser
+>   authorization; Inbox Island requests its removal after every run and on
+>   Disconnect.
 > • Raw bodies, HTML, attachments, summaries, and OAuth credentials are not
->   persisted.
+>   stored by Inbox Island.
 > • Only minimal account-scoped derived triage state is stored locally.
 >
 > Google classifies `gmail.readonly` as a restricted scope. It can read mailbox
@@ -44,9 +48,18 @@
 - **Support:** https://github.com/clawSean/inbox-island/issues
 - **Source:** https://github.com/clawSean/inbox-island
 
-All four URLs are publicly reachable. The Official URL field still requires
-Search Console verification in JPop's authenticated account; that dashboard
-step must happen on JPop's own device.
+All four URLs are publicly reachable (rechecked 2026-12-15). Reachability is
+not ownership proof. Two separate verifications are still open:
+
+- **Store Official URL field.** Its pull-down lists only sites verified in
+  Search Console for the Google account signed in to the Developer Dashboard.
+  The Store publisher account is not recorded yet; if JPop submits the
+  listing, that verification and the dashboard step happen in JPop's account
+  on JPop's own device.
+- **Google OAuth authorized domain.** A project Owner or Editor can do this, so
+  the delegated `seancrustacean@gmail.com` identity is eligible. Eligibility is
+  not verification: the account must still prove control of the site in Search
+  Console, which depends on actual DNS or site access.
 
 ## Graphic assets
 

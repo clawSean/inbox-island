@@ -12,9 +12,10 @@
 
 > Uses Google Chrome's Identity API after an explicit user click to request only
 > read-only Gmail access for the Google account available to Chrome. Inbox
-> Island keeps the resulting access token only in memory for the bounded run,
-> does not persist or refresh it, and removes it from Chrome's token cache after
-> the run and on Disconnect.
+> Island holds the resulting access token only in extension-page memory for
+> the bounded run and does not write it to extension storage or refresh it.
+> Chrome may temporarily cache the token as part of browser authorization;
+> Inbox Island requests its removal after the run and on Disconnect.
 
 ### `https://gmail.googleapis.com/*`
 
@@ -44,8 +45,9 @@ Disclose at least:
 
 - **Personally identifiable information:** selected Gmail address plus message
   sender/recipient addresses.
-- **Authentication information:** the short-lived OAuth access token held in
-  memory.
+- **Authentication information:** the short-lived OAuth access token, held by
+  Inbox Island in extension-page memory and possibly cached temporarily by
+  Chrome.
 - **Personal communications:** Gmail subjects, timestamps, labels, and message
   text in the bounded slice.
 
@@ -63,7 +65,10 @@ Certify only while the shipped code and public policy retain all of these:
 - Data is not sold or used for advertising, creditworthiness, or unrelated
   profiling.
 - Data is not transferred to third parties or an Inbox Island server.
-- Humans cannot read user mail through Inbox Island.
+- The developer and third parties cannot access your mail through Inbox
+  Island. The user reads their own results in their own browser; any
+  demonstration video or support exchange must not contradict this by
+  exposing another person's mail.
 - Google user data is not used to train or improve a generalized/foundation
   model.
 - The extension complies with the Chrome Web Store User Data Policy, including

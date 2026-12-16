@@ -1,6 +1,6 @@
 # STATUS
 
-Updated: 2026-12-15 by Sean
+Updated: 2026-12-16 by Sean
 
 ## Current decision
 
@@ -182,3 +182,21 @@ ClawPop. Sean's own Google account may manage the dedicated GCP project and run
 the live pilot on ClawPop. It must not be added as a test user.
 
 Sequencing: `ROADMAP.md`
+
+## Google Cloud console state (2026-12-16)
+
+Done through the owner's shared console tab at JPop's request:
+
+- unused Web application client `Inbox Island Browser OAuth` deleted
+  (restorable for 30 days); only the Chrome Extension client remains;
+- Branding saved: homepage, privacy policy link, authorized domain
+  `jpop.cloud` (replacing `chromiumapp.org`), 128 px logo, and
+  `seancrustacean@gmail.com` added as a developer contact;
+- Data Access confirmed as `gmail.readonly` only;
+- Audience promoted to **In production**; the console now shows "requires
+  verification" and 1 of 100 cap users used.
+
+Not done: Search Console domain verification, the live pilot and video, the
+Verification Center submission, and the Store submission. Store publisher ID:
+`2e9e18b6-b6dd-4851-a411-7b9267e9cdf9`. Reviewer-facing `[CONFIRM ...]` markers
+in `webstore/TEST-INSTRUCTIONS.md` about Production can now be resolved.

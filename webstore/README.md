@@ -1,11 +1,11 @@
 # Chrome Web Store submission kit
 
-Updated 2026-12-15 for canonical item ID
+Updated 2026-12-16 for canonical item ID
 `jeemdbgakejlmmmbngpihndfkjiddbhl`.
 
 This directory contains copy and synthetic-only assets for the existing Web
 Store draft. It is not proof that the extension or Google OAuth app has been
-approved. As of 2026-12-15 nothing here has been uploaded or submitted.
+approved. As of 2026-12-16 the Store item is a draft; neither review is confirmed submitted.
 
 The public source/support repository and final privacy endpoints are live:
 
@@ -59,9 +59,10 @@ Public Gmail authorization remains a separate Google review:
 Arc and Dia are excluded from the support claim because their fresh-profile
 OAuth probes reach Google's provider-error page.
 
-Still open as of 2026-12-15: OAuth promotion to In Production, the
-live-account Chrome proof, the Store upload and submission, Google
-verification, and Google's assessment determination. The plan is to submit
+OAuth is In Production and the authorized QA pilot has run, including an
+instrumented follow-up. See `resources/pilot/` for scope and the cold-Gmail link
+caveat. Still open: verification video, final Store dashboard checks and
+submission, Google verification, and Google's assessment determination. The plan is to submit
 Store review and Google verification in parallel after the live pilot, release
 Private to trusted testers first, and go Public only after Google's
 verification. See `SUBMISSION-CHECKLIST.md`.

@@ -1,20 +1,19 @@
 # Google OAuth verification packet
 
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 This is the canonical submission copy for Inbox Island's public Google OAuth
 review. It describes the Chrome-first `0.5.0` architecture exactly. Do not use
 the withdrawn Web-client/private-pilot language from `0.4.9`.
 
-## Status on 2026-12-15
+## Status on 2026-12-16
 
-Nothing in this packet has been submitted. Done: `seancrustacean@gmail.com`
-holds the project-scoped Editor role. Not done: Audience is still External /
-Testing, the unused Web application client still exists, the domain is not
-verified, the live pilot has not run, and no video is recorded. Audience and
-Branding were not inspected. Confirm each of these in the console before
-submitting, because the quoted statements below describe the intended
-submitted state.
+Nothing in this packet has been submitted. Audience is In Production, the
+unused Web client is deleted, Branding is saved, and the support email is
+Sean's delegated identity. The authorized QA live pilot and instrumented
+follow-up are recorded in `resources/pilot/`. No verification video exists yet.
+JPop confirmed Search Console verification of the homepage URL-prefix property;
+check the Verification Center's domain ownership status before submission.
 
 ## Frozen production boundary
 
@@ -41,22 +40,16 @@ submitted state.
   No Inbox Island server, analytics system, cloud model, or third party receives
   Google user data.
 
-The existing dedicated project should be promoted from Testing to Production
-instead of creating a second project and changing the already-pinned client.
-Google recommends separate development and production projects, but does not
-require them. This project has no unrelated app or OAuth client that belongs in
-the production review. Remove the unused Web application client before
-submission so every remaining client is production-ready.
-
-Production promotion is planned before the live pilot and has not happened
-yet. No test users are added or removed. In Production is not the same as
+The existing dedicated project was promoted to Production on 2026-12-16;
+the unused Web application client was deleted. The pinned Chrome client is
+unchanged. No test users are added or removed. In Production is not the same as
 verified: promotion lifts the configured Testing audience restriction, while
 Google's unverified-app warning and its cap of 100 new users in total stay in
 force until verification succeeds. Organization controls, account
 protections, a verification rejection, or an exhausted cap can still block an
 authorization.
 
-Before approval the only users are Sean's designated pilot identity and then a
+Before approval the only users are Sean's owner-authorized QA identity and then a
 small Private Chrome Web Store trusted-tester group, kept well below the cap
 and told the app is not yet verified. Store trusted testers are not OAuth test
 users. Public distribution waits for Google's approval.

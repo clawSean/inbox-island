@@ -2,18 +2,19 @@
 
 Inbox Island is a local-first Gmail triage extension for Google Chrome. It
 reads a bounded recent Inbox/Sent slice, classifies it in the browser, and
-leaves Gmail unchanged.
+never changes your mailbox itself.
 
 > **Current state:** `0.5.0` is the Chrome-first public-release candidate.
 > The complete source gate and clean-tree package receipt pass. The exact ZIP
-> remains held for a human-completed live Chrome pilot and authenticated
-> Google/Store submission. The published `0.4.9` artifact is
+> has passed an authorized live QA pilot and instrumented read-only checks,
+> with a documented first-open Gmail link caveat. Google/Store review remains
+> unsubmitted; public launch is not approved. The published `0.4.9` artifact is
 > historical only and must not be uploaded or made public.
 
 ## Product contract
 
 - Categories are advisory shortcuts; Gmail remains authoritative.
-- Every real result can open the exact thread in Gmail.
+- Each real result links back to Gmail. On a newly signed-in Gmail session, the first click may open the inbox; choosing the link again opens the thread. Viewing mail in Gmail itself may mark it read.
 - The extension cannot send, reply, label, archive, delete, or mark mail read.
 - Mail and tokens never pass through an Inbox Island server or cloud model.
 - Raw bodies, HTML, attachments, summaries, and OAuth material are not

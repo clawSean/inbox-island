@@ -1,0 +1,276 @@
+{
+  "time": "2026-12-17T00:14:01.996Z",
+  "browser": "159.0.8154.59",
+  "accountMatched": true,
+  "messageReadsBeforeConfirmation": 0,
+  "counts": {
+    "needs-me": 9,
+    "review": 1,
+    "waiting": 0,
+    "record": 0,
+    "noise": 1,
+    "all": 11
+  },
+  "requests": [
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "profile"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "profile"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "messages"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "extension-local",
+      "method": "GET",
+      "category": "other"
+    },
+    {
+      "origin": "https://gmail.googleapis.com",
+      "method": "GET",
+      "category": "profile"
+    }
+  ],
+  "errors": [],
+  "link": {
+    "validOrigin": true,
+    "landedAtInbox": false,
+    "threadRoute": true
+  },
+  "storage": {
+    "stores": [
+      {
+        "store": "derived",
+        "count": 0
+      }
+    ],
+    "localStorageKeys": 0,
+    "sessionStorageKeys": 0
+  },
+  "reconnectRequiresConfirmation": true,
+  "reconnectNoRead": true,
+  "finalDisconnected": "Gmail not connected",
+  "passed": true
+}

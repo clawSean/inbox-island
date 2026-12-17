@@ -1,7 +1,9 @@
 # Chrome Web Store and Google submission checklist
 
-Status date: 2026-12-15. Nothing has been uploaded or submitted to the Store,
-the OAuth project is still External / Testing, and the live pilot has not run.
+Status date: 2026-12-16. The Store item remains a draft; neither review is
+confirmed submitted. OAuth is In Production. The authorized QA live pilot and
+instrumented follow-up passed with a documented first-open Gmail link caveat.
+Video and final dashboard verification remain outstanding.
 
 The first public release is Google Chrome-only. Chrome Web Store review and
 Google restricted-scope verification are separate processes, submitted in
@@ -44,10 +46,11 @@ Two release gates apply, and they are different:
 - [x] Exact `0.5.0` disposable Chrome proof reaches Google's real chooser from
       a trusted click with zero Gmail requests. This proves the authorization
       entry point only, not Gmail functionality.
-- [ ] An authorized live-account Chrome pilot proves disclosure, consent,
-      returned-address confirmation, bounded sync, Gmail link, token cleanup,
-      Disconnect, and local-data clear on the exact package. Until this
-      passes, do not describe `0.5.0` as release-ready.
+- [x] Authorized QA pilot: consent, account confirmation, bounded sync,
+      reconnect, Disconnect and empty local stores verified. Loaded files match
+      the Store ZIP after development-key normalization. First cold Gmail click
+      landed on the inbox; subsequent thread navigation passed. Token removal
+      is requested, not independently inspected. See `resources/pilot/`.
 - [x] Public name is frozen as **Inbox Island** for `0.5.0`. An adjacent paid
       email-privacy training product uses the same words; no legal clearance or
       exclusivity claim is made.
@@ -62,13 +65,13 @@ through JPop's personal Google session.
       `resources/GOOGLE-OAUTH-VERIFICATION.md`.
 - [x] Sean's Google identity holds project-scoped Editor access (granted
       2026-12-15). No test user was created.
-- [ ] Inspect Audience and Branding, which were not inspected on 2026-12-15.
-- [ ] Remove the unused Web application OAuth client from the dedicated
+- [x] Audience and Branding inspected on 2026-12-16.
+- [x] Remove the unused Web application OAuth client from the dedicated
       `inbox-island` project after confirming it is unused.
 - [ ] Finalize branding/support contacts and verify `jpop.cloud` by proving
       site control in Search Console. Editor makes the account eligible; it is
       not itself domain verification.
-- [ ] Confirm Data Access contains only `gmail.readonly` and switch Audience to
+- [x] Confirm Data Access contains only `gmail.readonly` and switch Audience to
       In Production before the live pilot.
 - [ ] Record the complete consent/use video with the exact candidate.
 - [ ] Submit Branding, then restricted-scope verification.

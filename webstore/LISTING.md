@@ -12,13 +12,13 @@
 ## Detailed description
 
 > Inbox Island helps you find recent Gmail threads that likely need a reply or
-> attention, while leaving Gmail unchanged.
+> attention, without Inbox Island changing your mailbox.
 >
 > You connect the Google account available through Chrome and start each sync.
 > Inbox Island supports Google Chrome for this first public release. It reads a
 > bounded recent Inbox/Sent slice, classifies it in your browser, and groups
 > threads into Needs me, Review, Waiting, Records, Low signal, and All mail.
-> Every real result can open the exact thread in Gmail.
+> Each real result links back to Gmail. On a newly signed-in Gmail session, the first click may open the inbox; choosing the link again opens the thread. Viewing mail in Gmail itself may mark it read.
 >
 > Privacy by architecture:
 > • Mail goes directly from Google to your browser.

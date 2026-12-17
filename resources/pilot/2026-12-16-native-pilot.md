@@ -84,3 +84,20 @@ normalizing only the development manifest key. No package bytes changed.
   token removal is requested by the source, not independently proven here.
 
 Sanitized instrumented evidence: `2026-12-16-network-proof.json`.
+
+## Follow-up link trials and recording
+
+Three cache-cleared Gmail-tab trials in the existing authenticated profile
+reached a thread route with the selected subject visible, not the inbox.
+Gmail rewrote the URL's thread identifier; simple hash equality was false, so
+this is route/subject evidence, not independent exact-thread-ID verification.
+It is not three fresh Google sign-ins and does not erase the initial cold failure.
+See `2026-12-16-link-regression.json`.
+
+A second consent was recorded after revoking only this QA account's Inbox Island
+grant. The observed warning, read-only consent, account confirmation, sync and
+Disconnect/Clear succeeded again. Raw capture remains private. A sanitized
+video draft is being checked; no hosted verification-video URL exists yet.
+The capture tool's MP4 compresses retained frames to constant 8fps, so the
+review copy is reconstructed from original frame timestamps, not presented as
+an uninterrupted real-time video. No audio narration has been recorded.

@@ -11,7 +11,7 @@ the withdrawn Web-client/private-pilot language from `0.4.9`.
 Nothing in this packet has been submitted. Audience is In Production, the
 unused Web client is deleted, Branding is saved, and the support email is
 Sean's delegated identity. The authorized QA live pilot and instrumented
-follow-up are recorded in `resources/pilot/`. No verification video exists yet.
+follow-up are recorded in `resources/pilot/`. A private consent/use recording and sanitized draft exist; final verification-video review and hosting remain open.
 JPop confirmed Search Console verification of the homepage URL-prefix property;
 check the Verification Center's domain ownership status before submission.
 
@@ -123,7 +123,7 @@ real message prose beyond what is necessary to prove the feature.
 6. Click **Sync selected account** and show the bounded local triage results.
 7. Open one result in Gmail to prove thread navigation; do not modify Gmail.
 8. Show **Disconnect Gmail**, clear local data, and explain that Chrome's token
-   cache is cleared while Google-side revocation remains available in Google
+   cache removal is requested while Google-side revocation remains available in Google
    Account settings.
 9. Show the public privacy policy, source repository, release tag, and exact
    package hash.

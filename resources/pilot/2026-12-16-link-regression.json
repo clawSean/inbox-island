@@ -1,0 +1,44 @@
+{
+  "time": "2026-12-17T00:21:03.972Z",
+  "browser": "159.0.8154.59",
+  "link": {
+    "trials": [
+      {
+        "trial": 1,
+        "originCorrect": true,
+        "urlThreadIdUnchanged": false,
+        "threadRoute": true,
+        "subjectVisible": true,
+        "inbox": false
+      },
+      {
+        "trial": 2,
+        "originCorrect": true,
+        "urlThreadIdUnchanged": false,
+        "threadRoute": true,
+        "subjectVisible": true,
+        "inbox": false
+      },
+      {
+        "trial": 3,
+        "originCorrect": true,
+        "urlThreadIdUnchanged": false,
+        "threadRoute": true,
+        "subjectVisible": true,
+        "inbox": false
+      }
+    ],
+    "scope": "Authenticated existing profile, fresh Gmail tab and cleared HTTP cache per trial; not a fresh Google sign-in/profile."
+  },
+  "storage": {
+    "stores": [
+      {
+        "store": "derived",
+        "count": 0
+      }
+    ],
+    "localStorageKeys": 0,
+    "sessionStorageKeys": 0
+  },
+  "finalDisconnected": "Gmail not connected"
+}

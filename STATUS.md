@@ -149,7 +149,7 @@ checks and both submissions remain open. No public-launch approval is implied.
    support contact updated and Audience promoted to In Production.
    Do not add any test user.
 3. **Partial.** Authorized live QA pilot and read-only network/storage checks
-   complete; verification video still outstanding. Chrome token-cache deletion
+   complete; final verification video still outstanding. Chrome token-cache deletion
    itself was not inspected. Package/build byte parity confirmed.
 4. **Open, in parallel after gate 3.**
    - Google: submit Branding, then restricted-scope verification with the

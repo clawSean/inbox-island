@@ -1,9 +1,10 @@
 # Chrome Web Store and Google submission checklist
 
-Status date: 2026-12-16. The Store item remains a draft; neither review is
-confirmed submitted. OAuth is In Production. The authorized QA live pilot and
-instrumented follow-up passed with a documented first-open Gmail link caveat.
-Video and final dashboard verification remain outstanding.
+Status date: 2026-12-16. Google Branding is verified; restricted-scope
+verification is submitted and under review. The privacy-redacted live demo is
+hosted unlisted. The exact-package QA pilot and instrumented follow-up passed
+with the documented first-open Gmail link caveat. Store submission remains
+owner-controlled and unconfirmed; no public-launch approval is implied.
 
 The first public release is Google Chrome-only. Chrome Web Store review and
 Google restricted-scope verification are separate processes, submitted in
@@ -68,13 +69,14 @@ through JPop's personal Google session.
 - [x] Audience and Branding inspected on 2026-12-16.
 - [x] Remove the unused Web application OAuth client from the dedicated
       `inbox-island` project after confirming it is unused.
-- [ ] Finalize branding/support contacts and verify `jpop.cloud` by proving
-      site control in Search Console. Editor makes the account eligible; it is
-      not itself domain verification.
+- [x] Branding/support contacts finalized; owner confirmed Search Console
+      proof and Verification Center reports Branding verified and active.
 - [x] Confirm Data Access contains only `gmail.readonly` and switch Audience to
       In Production before the live pilot.
-- [ ] Record the complete consent/use video with the exact candidate.
-- [ ] Submit Branding, then restricted-scope verification.
+- [x] Host the exact-candidate consent/use video unlisted; edited timing and
+      privacy redactions are disclosed in the submission.
+- [x] Submit Branding, then restricted-scope verification; receipt confirms
+      Trust and Safety received the form. Approval is still pending.
 - [ ] Obtain Google's security-assessment determination and resolve every
       review follow-up.
 
